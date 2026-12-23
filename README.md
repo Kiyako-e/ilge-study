@@ -4,7 +4,8 @@
 
 [Статья (PDF)](paper/2603.22665v4.pdf) · [Код авторов](https://github.com/eyali123/ILGE) · [Обзор](docs/overview.md) · [План исследования](docs/research.md)
 
-**[Отчёт об экспериментах и открытые вопросы](docs/results.md)**
+**[Гипотезы и выводы за 3 минуты](docs/summary.md)** · **[Как читать исследование](docs/guide.md)**
 
+**[Отчёт об экспериментах и открытые вопросы](docs/results.md)**
 
 **[Доклад по результатам 14 экспериментов (PDF)](docs/ILGE-talk.pdf)**
